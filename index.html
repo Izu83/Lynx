@@ -9,14 +9,15 @@
   <style>
     body{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;background:radial-gradient(ellipse at center,#101f39,#070b12 62%);font:600 18px "Segoe UI",system-ui,sans-serif}
     a{display:flex;align-items:center;gap:18px;padding:18px 26px;color:white;background:#165dc7;border:1px solid #498cec;border-radius:14px;text-decoration:none;box-shadow:0 12px 42px #0005}
-    a:hover{background:#1b68db}a:focus-visible{outline:3px solid white;outline-offset:6px}
+    a[href]:hover{background:#1b68db}a:focus-visible{outline:3px solid white;outline-offset:6px}
+    a[aria-disabled]{background:#142743;border-color:#264877}
     small{display:block;color:#e0edff;font-size:13px;font-weight:400;margin-top:3px}
   </style>
 </head>
 <body>
-  <a href="https://github.com/Izu83/Lynx/releases/latest/download/Lynx-Setup.exe">
+  <a role="link" aria-disabled="true">
     <svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
-    <span>Download Lynx Setup<small>Windows x64 · 116 MiB · Unsigned</small></span>
+    <span>Lynx Setup<small>Windows x64 · Download unavailable</small></span>
   </a>
 </body>
 </html>
